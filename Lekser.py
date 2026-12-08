@@ -11,6 +11,7 @@ class TokenType(Enum) :
     GET = "GET"
     POST = "POST"
     PUT = "PUT"
+    PATCH = "PATCH"
     DELETE = "DELETE"
     TRUE = "true"
     FALSE = "false"
@@ -40,6 +41,8 @@ class TokenType(Enum) :
     COLON = ":"
     COMMA = ","
     DOT = "."
+    HEADER = "header"
+    BODY = "body"
     NEWLINE = "<newline>"
     EOF = "<eof>"
 
